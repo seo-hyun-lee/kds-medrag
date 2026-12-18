@@ -1,0 +1,23 @@
+# 핵심
+numpy>=1.24
+pandas>=2.0
+pyarrow>=14.0
+tqdm>=4.66
+tabulate>=0.9
+
+# 한국어 형태소 (BM25 토큰화 · 문장분할)
+kiwipiepy>=0.17
+
+# 희소 검색
+rank_bm25>=0.2.2
+
+# 밀집 검색 / 리랭킹
+torch>=2.1
+transformers>=4.40
+sentence-transformers>=3.0
+
+# 벡터 인덱스  (GPU 환경이면 faiss-cpu 대신 faiss-gpu)
+faiss-cpu>=1.8.0
+
+# 데모 UI (STEP 6에서 사용)
+streamlit>=1.35
