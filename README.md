@@ -115,8 +115,6 @@ Hit@8은 상위 8개 안에 정답을 직접 뒷받침하는 근거가 있는 �
 
 Cochran's Q = 2.43, p = 0.297로 **세 조건 간 유의한 차이가 없습니다.** 사전 지정한 주 평가지표인 `<0.80` 구간(n=274)에서도 No-RAG 83.9% → Fused 84.7%(Holm p = 1.0)로 개선을 확인하지 못했습니다. 전체 분석은 [`results/3arm_ablation.md`](results/3arm_ablation.md)에 있습니다.
 
-![3arm](results/3arm_accuracy.png)
-
 서술형·단답형 50문항 (LLM 채점, 2점 만점)
 
 | 조건 | 2점 비율 | 평균 점수 |
